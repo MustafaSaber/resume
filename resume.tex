@@ -194,8 +194,8 @@
 
     \section{About Me}
         \begin{onecolentry}
-            I'm a software engineer who likes to work with infrastructure and backend systems. I have experience in building scalable and reliable systems.
-            I mostly work/support with services making developers' life easier. Worked with GoLang, Python and Kubernetes.
+            Senior Software Engineer focused on cloud infrastructure and backend systems.
+            I build and operate Kubernetes ingress and HTTP routing systems in Go.
         \end{onecolentry}
         % \vspace{0.2 cm}
         % \begin{onecolentry}
@@ -218,22 +218,28 @@
         %     \end{highlights}
         % \end{onecolentry}
     
+    % Fill in the effective month and year of the promotion.
+    \newcommand{\promotiondate}{July 2026}
+
     \section{Experience}
-        \begin{twocolentry}{
-            April 2022 – Now
-        }
-            \textbf{Software Engineer}, Zalando SE\end{twocolentry}
+        \begin{onecolentry}
+            \textbf{Zalando SE}, Berlin, Germany
+        \end{onecolentry}
+
+        \begin{twocolentry}{\promotiondate{} – Present}
+            \textbf{Senior Software Engineer}
+        \end{twocolentry}
+        \begin{twocolentry}{April 2022 – \promotiondate}
+            \textbf{Software Engineer}
+        \end{twocolentry}
 
         \vspace{0.10 cm}
         \begin{onecolentry}
             \begin{highlights}
-                \item Maintaining and developing Zalando's ingress controller (\href{https://github.com/zalando/skipper}{skipper}) for Kubernetes.
-                \item Taking part in OnCall rotation for the team.
-                \item Working on \href{https://engineering.zalando.com/posts/2025/02/scaling-beyond-limits-harnessing-route-server-for-a-stable-cluster.html}{RouteSRV}, a proxy service between Skipper and Kubernetes.
-                Helping in 3x ingress instances scaling. 
-                \item Working on implementing Kubernetes Validation Webhook for Skipper filters and predicates used in Ingress and RouteGroups resources.
-                \item Rewriting of FabricGateway from Scala to GoLang.
-                \item Supporting and implementing versioning for FabricGateway.
+                \item Contributed to \href{https://engineering.zalando.com/posts/2025/02/scaling-beyond-limits-harnessing-route-server-for-a-stable-cluster.html}{Route Server}, a caching layer that reduced load on the Kubernetes API and enabled Skipper to scale to 300 pods. The production rollout had zero downtime.
+                \item Official maintainer of \href{https://github.com/zalando/skipper}{Skipper}, Zalando's open-source Kubernetes ingress controller. Develop and operate Skipper in production and participate in the on-call rotation.
+                \item Contributed to a Kubernetes admission webhook that validates Skipper filters and predicates in Ingress and RouteGroup resources.
+                \item Helped migrate FabricGateway from Scala to Go and implement versioning.
             \end{highlights}
         \end{onecolentry}
         \vspace{0.2 cm}
